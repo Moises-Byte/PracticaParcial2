@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Manipulación del DOM</title>
+    <link rel="stylesheet" href="No.css">
+</head>
+<body>
+    <header>
+        <h1>Menu de Practicas</h1>
+    </header>
+
+    <section class="carrusel">
+        <div class="carrusel-contenedor">
+            <div class="slide activo">
+                <img src="https://www.hyperhype.es/wp-content/uploads/2020/02/xenoblade-chronicles.jpg" alt="Imagen 1">
+            </div>
+            <div class="slide">
+                <img src="https://images3.alphacoders.com/138/thumb-440-1381569.webp" alt="Imagen 2">
+            </div>
+            <div class="slide">
+                <img src="https://wallpapers.com/images/hd/rukia-kuchiki-silhouette-new-bleach-8tag1bebttlbz044.jpg" alt="Imagen 3">
+            </div>
+        </div>
+        <button class="btn-carrusel prev" onclick="cambiarSlide(-1)">⟨</button>
+        <button class="btn-carrusel next" onclick="cambiarSlide(1)">⟩</button>
+    </section>
+
+    <section class="acciones">
+        <h2>Opciones</h2>
+        <label><input type="checkbox" onchange="mostrarOcultar(this)"> Mostrar/Ocultar</label>
+        <label><input type="checkbox" onchange="aplicarEstilo(this)"> Estilo Extra</label>
+        <label><input type="checkbox" onchange="agregarEliminarTexto(this)"> Agregar</label>
+        <label><input type="checkbox" onchange="modoOscuro(this)"> Modo Oscuro</label>
+    </section>
+
+    <section>
+        <div id="rect" class="rect">
+            <p id="texto">Texto inicial</p>
+        </div>
+    </section>
+
+    <section class="inputs">
+        <input type="text" id="nombre" placeholder="Escribe tu nombre">
+        <input type="button" value="Validar" onclick="validarNombre()">
+        <input type="button" value="Recargar" onclick="recargar()">
+        <input type="button" value="Probar Error" onclick="probarError()">
+    </section>
+
+    <footer>
+        <p>Hola Ing JP</p>
+    </footer>
+
+    <script src="Talvez.js"></script>
+</body>
+</html>
+
+

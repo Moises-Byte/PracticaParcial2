@@ -1,0 +1,119 @@
+
+body {
+    background: linear-gradient(to bottom right, #1e3a8a, #2563eb);
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+header {
+    padding: 1rem;
+    background-color: rgba(0, 0, 0, 0.2);
+    font-size: 1.5rem;
+}
+
+footer {
+    padding: 0.5rem;
+    font-size: 0.9rem;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+.carrusel {
+    position: relative;
+    width: 80%;
+    max-width: 500px;
+    margin: 1rem auto;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.4);
+}
+
+.carrusel-contenedor {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+    min-width: 100%;
+}
+
+.slide img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+}
+
+.btn-carrusel {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    padding: 0.3rem 0.6rem;
+}
+
+.prev { left: 0; }
+.next { right: 0; }
+
+.rect {
+    width: 250px;
+    height: 120px;
+    background-color: #dc2626;
+    margin: 1rem auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+body.oscuro {
+    background: linear-gradient(to bottom right, #0f172a, #1e293b);
+    color: #e2e8f0;
+}
+
+body.oscuro .rect {
+    background-color: #f87171;
+    color: #1e293b;
+}
+
+.oculto {
+    display: none;
+}
+
+.extra {
+    transform: scale(1.1);
+    border: 3px solid white;
+}
+
+.acciones {
+    margin: 1rem 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.8rem;
+}
+
+.inputs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    margin: 1rem 0;
+}
+
+.inputs input, .inputs button {
+    padding: 0.5rem;
+    border-radius: 5px;
+    border: none;
+}
+
